@@ -39,6 +39,7 @@ class Program
                 {
                     if (numbers.Contains(num))
                     {
+                        // Bounus 
                         Console.WriteLine($"{num} already exists, duplicates are not allowed");
                     }
                     else
